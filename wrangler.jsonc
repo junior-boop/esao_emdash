@@ -9,22 +9,24 @@
 	"d1_databases": [
 		{
 			"binding": "DB",
-			"database_name": "personnal-site","database_id": "116b5087-a2c4-4ba9-b393-a3d1b39706a7",
+			"database_name": "personnal-site",
+			"database_id": "116b5087-a2c4-4ba9-b393-a3d1b39706a7",
 			// Run `wrangler d1 create personal-site` and paste the ID here
 		},
 	],
 	"r2_buckets": [
 		{
 			"binding": "MEDIA",
-			"bucket_name": "my-emdash-media","preview_bucket_name": "my-emdash-media",
+			"bucket_name": "my-emdash-media",
+			"preview_bucket_name": "my-emdash-media",
 		},
 	],
 	"observability": {
 		"enabled": true,
-	},
-	"worker_loaders": [
-		{
-			"binding": "LOADER",
-		},
-	],
+	}
+	// "worker_loaders": [
+	// 	{
+	// 		"binding": "LOADER",
+	// 	},
+	// ],
 }
